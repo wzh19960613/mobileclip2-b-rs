@@ -4,6 +4,12 @@ version = "0.1.0"
 edition = "2024"
 description = "Pure Rust MobileCLIP2-B text and image encoders producing CLIP-aligned [N, 512] embeddings."
 license = "MIT"
+repository = "https://github.com/wzh19960613/mobileclip2-b-rs"
+keywords = ["mobileclip2", "clip", "embeddings", "candle", "inference"]
+categories = ["computer-vision", "multimedia::images", "science"]
+
+[package.metadata.docs.rs]
+features = ["text", "image", "pt-loader", "ts-loader"]
 
 [lib]
 name = "mobileclip2_b_rs"
