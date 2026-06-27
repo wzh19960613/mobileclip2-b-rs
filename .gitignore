@@ -1,0 +1,7 @@
+/target
+/Cargo.lock
+*.safetensors
+# Large generated artifacts
+coco80.f32
+
+.DS_Store
